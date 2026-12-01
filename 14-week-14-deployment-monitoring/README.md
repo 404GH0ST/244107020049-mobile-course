@@ -41,6 +41,7 @@ Seluruh bukti distribusi, hasil pengujian, analisis dampak, keputusan rilis, dan
 | `dart format --output=none --set-exit-if-changed .` | Lulus — 73 berkas, 0 perubahan |
 | `flutter analyze --fatal-infos` | Lulus — `No issues found!` |
 | `flutter test --coverage` | Lulus — **92 test passed**, coverage **71,1%** (`963/1355` baris) |
+| GitHub Actions CI (`flutter-week14-ci.yml`) | Run [`46634939861`](https://github.com/404GH0ST/244107020049-mobile-course/actions/runs/46634939861) pada commit `306b81e` (`v1.2.0-beta.1`) — **Sukses** (7m 39d, artefak `android-builds-week14`) |
 | `app-release.aab` | 55.393.769 byte (52,8 MiB), SHA-256 `54e2e0a71b5fa6822b071275db1c98b04a4cd2f1bd35a5ad546818843ec93c5b`, signer `CN=Agus Prasetyo` |
 | `app-release.apk` | 54.772.608 byte (52,2 MiB), SHA-256 `117501dee74bc212bcc08a3741138b89d984f6f1e7216226a522d778d075c5b4`, `versionName=1.2.0`, `versionCode=3`, signer `CN=Agus Prasetyo` |
 | Firebase App Distribution | Release **`42eg3qnkpmbq0`** (`1.2.0 (3)`) terunggah, release notes ditambahkan, didistribusikan ke tester internal (`de***@gmail.com`) |

@@ -10,7 +10,8 @@ Laporan ini mendokumentasikan penyiapan kandidat rilis beta, distribusi internal
 | --- | --- |
 | **Aplikasi** | Campus Notify (`id.ac.polinema.campus_notify`) |
 | **Versi (`pubspec.yaml`)** | `1.2.0+3` (`versionName: 1.2.0`, `versionCode: 3`, naik dari `1.1.0+2` pada Minggu 13) |
-| **Tag Git Target** | `v1.2.0-beta.1` |
+| **Commit & Tag Git** | Commit `306b81e`, tag beranotasi `v1.2.0-beta.1` |
+| **GitHub Actions CI Run** | [`46634939861`](https://github.com/404GH0ST/244107020049-mobile-course/actions/runs/46634939861) — **Sukses** (`verify-and-build-beta` dalam 7m 39d, artefak `android-builds-week14` terunggah) |
 | **Project Firebase** | `campus-notify-244107020049` (Project Number `692441386755`, Android App ID `1:692441386755:android:c49177aa4f36268586e336`) |
 | **Tanggal Build & Pengujian** | 1 Desember 2026 |
 | **Lingkungan Build Lokal** | Flutter 3.50.1 (`stable`), Dart 3.14.0, OpenJDK 25.0.4 (Android Studio JBR), AGP 9.3.1, Gradle 9.5.0, Android SDK Platform 36, Build-Tools 36.0.0 |
